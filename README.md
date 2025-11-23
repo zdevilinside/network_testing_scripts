@@ -1,0 +1,1 @@
+I recently built these scripts to help others gather the information they would need to help the Gl.iNet Discord tech support volunteers get the information they needed to assist others.  These tools have been forked by WickedYoda and he has my full support in doing so.  Thank you Wicked for the help you give others!
