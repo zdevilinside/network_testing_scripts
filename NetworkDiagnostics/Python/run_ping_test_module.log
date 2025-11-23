@@ -1,0 +1,11 @@
+2025-09-13 14:45:41 | --- Ping Test ---
+2025-09-13 14:45:41 | Pinging 8.8.8.8 with 32 bytes of data:
+2025-09-13 14:45:41 | Request timed out.
+2025-09-13 14:45:42 | Reply from 8.8.8.8: bytes=32 time=111.0ms TTL=112
+2025-09-13 14:45:43 | Reply from 8.8.8.8: bytes=32 time=115.0ms TTL=112
+2025-09-13 14:45:43 | Reply from 8.8.8.8: bytes=32 time=115.0ms TTL=112
+2025-09-13 14:45:44 | Reply from 8.8.8.8: bytes=32 time=111.0ms TTL=112
+2025-09-13 14:45:44 | 
+Ping statistics for 8.8.8.8:
+2025-09-13 14:45:44 |     Packets: Sent=5, Received=4, Lost=1 (20.0% loss)
+2025-09-13 14:45:44 |     Min=111.0ms, Max=115.0ms, Avg=113.0ms, Jitter=2.67ms
